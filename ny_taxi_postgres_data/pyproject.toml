@@ -1,0 +1,4 @@
+[dependency-groups]
+dev = [
+    "pgcli>=4.7.1",
+]
